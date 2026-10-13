@@ -1,0 +1,8 @@
+{
+  "name": "MediaGuard PR Intelligence V.2.5",
+  "description": "Platform intelijen PR dan manajemen krisis real-time untuk humas profesional, dengan fokus pada konteks Jawa Barat dan Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
